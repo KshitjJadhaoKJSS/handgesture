@@ -1,0 +1,16 @@
+# Dataset paths (use absolute path)
+path: C:/Users/Hp/Desktop/Sign/data/splits
+train: train/images
+val: val/images
+test: test/images
+
+# Number of classes
+nc: 5
+
+# Class names (in order)
+names:
+  0: namaste
+  1: dhanyavad
+  2: ha
+  3: nahi
+  4: number_1
